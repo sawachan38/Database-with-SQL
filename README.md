@@ -1,5 +1,6 @@
+# Hospital Database and Queries to Extract Meaningful Infomation Developed with SQL
 # 1. Project Overview
-With the provided medical data on doctors, hospitals, patients and prescriptions, each in individual csv files, I created a new relational database using MySQL, with which some SQL queries were further created to extract specific information. Overall, this project demonstrates the use of data import, relational database modelling, and SQL queries to manage and extract meaningful infomration from the given dataset. 
+With the provided medical data on doctors, hospitals, patients and prescriptions, each in individual csv files, I created a new relational database using MySQL, with which some SQL queries were further developed to extract specific information. Overall, this project demonstrates the use of data import, relational database modelling, and SQL queries to manage and extract meaningful infomration from the given dataset. 
 
 # 2. Methods
 Firstly I imported and processed the data, organising into separate tables for each entity, defining primary keys and foreign keys to establish relationships between entities, and creating an additional table that integrates information on patients and doctors.
